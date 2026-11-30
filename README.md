@@ -1,156 +1,197 @@
-# Planej.ai
+<div align="center">
 
-Educador Financeiro Inteligente: uma aplicação web que transforma renda, gastos e um objetivo financeiro em um diagnóstico com sugestões práticas, ideias de renda extra e um plano de ação.
+# 💰 Planej.ai
 
-## O que o projeto faz
+### Educador Financeiro Inteligente
 
-O Planej.ai é uma aplicação de página única (SPA), somente front-end, sem servidor próprio e sem banco de dados remoto. A pessoa usuária preenche um formulário em 3 etapas (renda, gastos e objetivo financeiro), com valores em Real (BRL) formatados enquanto digita.
+Transforme renda, gastos e um objetivo em um diagnóstico financeiro personalizado, com sugestões práticas, ideias de renda extra e um plano de ação, gerados pelo Google Gemini.
 
-Ao concluir, a aplicação salva a simulação no `localStorage` do navegador e envia um prompt estruturado à API do Google Gemini. O resultado é exibido em quatro cartões: resumo, sugestões práticas, ideias de renda extra e plano de ação. O conteúdo tem caráter educativo e não recomenda produtos de investimento específicos.
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google-Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-113_testes-6E9F18?logo=vitest&logoColor=white)
 
-Também há tema claro e escuro, histórico de simulações e um chat com o Educador Financeiro.
+[Sobre](#-sobre) · [Funcionalidades](#-funcionalidades) · [Como executar](#-como-executar) · [Testando o fluxo](#-testando-o-fluxo-principal) · [Estrutura](#-estrutura-de-pastas)
 
-## Como executar
+</div>
+
+---
+
+## 📖 Sobre
+
+O **Planej.ai** é uma aplicação web de página única (SPA), somente front-end, sem servidor próprio e sem banco de dados remoto. Você preenche um formulário em 3 etapas (renda, gastos e objetivo) e recebe um diagnóstico em quatro cartões. O conteúdo é educativo e não recomenda produtos de investimento específicos.
+
+Os dados ficam no `localStorage` do próprio navegador.
+
+## ✨ Funcionalidades
+
+| Recurso | Descrição |
+| --- | --- |
+| 📝 **Formulário em 3 etapas** | Renda, gastos e objetivo, com barra de progresso, rascunho automático e máscara de moeda em Real (BRL). |
+| 🤖 **Diagnóstico com IA** | Resumo, sugestões práticas, ideias de renda extra e plano de ação, gerados pelo Gemini. |
+| 💬 **Chat com o Educador** | Converse sobre a sua simulação; a conversa fica salva no navegador. |
+| 🕘 **Histórico de simulações** | Reabra ou exclua simulações anteriores (até 50 salvas). |
+| ⏳ **Loading e erros tratados** | Skeletons durante a geração e uma mensagem própria para cada tipo de falha, com "Tentar novamente". |
+| 🌗 **Tema claro e escuro** | Segue a preferência do sistema e lembra a sua escolha. |
+| ♿ **Acessível** | Rótulos associados, foco visível, região `aria-live` e contraste mínimo de 4,5:1. |
+
+## 📸 Prints
+
+> Adicione as capturas em `docs/prints/` com os nomes abaixo. Enquanto os arquivos não existirem, as imagens não aparecem.
+
+| Tela inicial | Resultado |
+| :---: | :---: |
+| ![Tela inicial com o formulário de simulação](docs/prints/tela-inicial.png) | ![Resultado com os quatro cartões do diagnóstico](docs/prints/resultado.png) |
+
+| Histórico | Chat |
+| :---: | :---: |
+| ![Histórico de simulações salvas](docs/prints/historico.png) | ![Chat com o Educador Financeiro](docs/prints/chat.png) |
+
+| Tema escuro |
+| :---: |
+| ![Aplicação no tema escuro](docs/prints/tema-escuro.png) |
+
+## 🧰 Tecnologias
+
+- ⚛️ **React 19** e **TypeScript**
+- ⚡ **Vite**
+- 🎨 **Tailwind CSS 4** (`@tailwindcss/vite`)
+- 🧭 **react-router-dom 7**
+- 🖼️ **lucide-react** (ícones) e **react-loading-skeleton**
+- 🔤 **@fontsource/inter** (fonte auto-hospedada)
+- 🧠 **API do Google Gemini**
+- 🧪 **Vitest**, **Testing Library** e **fast-check** (testes por exemplo e por propriedades)
+- 🧹 **ESLint** e **Prettier**
+
+## 🚀 Como executar
 
 ### Pré-requisitos
 
-- Node.js 20.19.0 ou superior (na linha 22, use 22.13.0 ou superior). Essa é a versão mínima exigida pelas dependências instaladas, como Vite e o plugin do React.
-- npm (já incluído no Node.js).
-- Uma chave de API do Gemini (veja o passo 3).
+- **Node.js 20.19.0 ou superior** (na linha 22, use 22.13.0 ou superior), versão mínima exigida pelas dependências como o Vite.
+- **npm** (já incluído no Node.js).
+- Uma **chave de API do Gemini** (passo 3).
 
 ### Passo a passo
 
-1. Instale as dependências na raiz do projeto:
+**1. Clone e instale as dependências**
 
-   ```bash
-   npm install
-   ```
+```bash
+git clone https://github.com/Gtvnv/FinTech_IA.git
+cd FinTech_IA
+npm install
+```
 
-2. Crie o arquivo `.env` a partir do modelo `.env.example`:
+**2. Crie o arquivo `.env`**
 
-   ```bash
-   # Linux, macOS ou Git Bash
-   cp .env.example .env
+```bash
+# Linux, macOS ou Git Bash
+cp .env.example .env
 
-   # Windows (PowerShell)
-   Copy-Item .env.example .env
-   ```
+# Windows (PowerShell)
+Copy-Item .env.example .env
+```
 
-3. Obtenha a chave do Gemini no Google AI Studio:
-   1. Acesse <https://aistudio.google.com/apikey> e entre com sua conta Google.
-   2. Escolha a opção de criar uma chave de API e copie o valor gerado.
-   3. Abra o `.env` e cole a chave em `VITE_GEMINI_API_KEY`. Opcionalmente, informe em `VITE_GEMINI_MODEL` o nome do modelo; se ficar vazio, o modelo padrão do código é usado.
+**3. Obtenha a chave do Gemini**
 
-   ```env
-   VITE_GEMINI_API_KEY=cole_sua_chave_aqui
-   VITE_GEMINI_MODEL=
-   ```
+1. Acesse <https://aistudio.google.com/apikey> e entre com sua conta Google.
+2. Crie uma chave de API e copie o valor.
+3. Cole em `VITE_GEMINI_API_KEY` no `.env`. Opcionalmente, informe o modelo em `VITE_GEMINI_MODEL`; vazio usa o modelo padrão do código.
 
-   > Nunca versione o `.env`. O `.gitignore` já ignora `.env` e `.env.*` (exceto `.env.example`). Não coloque chaves reais no `.env.example`, em código ou em capturas de tela.
+```env
+VITE_GEMINI_API_KEY=cole_sua_chave_aqui
+VITE_GEMINI_MODEL=
+```
 
-4. Inicie o servidor de desenvolvimento:
+> [!WARNING]
+> Nunca versione o `.env`. O `.gitignore` já ignora `.env` e `.env.*` (exceto `.env.example`). Não coloque chaves reais em código, no `.env.example` nem em capturas de tela.
 
-   ```bash
-   npm run dev
-   ```
+**4. Rode em desenvolvimento**
 
-   Abra o endereço exibido no terminal (normalmente `http://localhost:5173`).
+```bash
+npm run dev
+```
 
-5. Gere a versão de produção:
+Abra o endereço mostrado no terminal (normalmente `http://localhost:5173`).
 
-   ```bash
-   npm run build
-   ```
+**5. Gere a versão de produção**
 
-   Os arquivos são gerados em `dist/`. Para visualizar o resultado localmente, use `npm run preview`.
+```bash
+npm run build
+npm run preview
+```
 
-Outros scripts: `npm run lint`, `npm run format` e `npm test`.
+### Scripts disponíveis
 
-### Aviso de segurança sobre a chave
+| Comando | O que faz |
+| --- | --- |
+| `npm run dev` | Servidor de desenvolvimento |
+| `npm run build` | Checagem de tipos e build de produção em `dist/` |
+| `npm run preview` | Serve o build localmente |
+| `npm run lint` | Executa o ESLint |
+| `npm run format` | Formata o código com Prettier |
+| `npm test` | Executa os testes uma vez |
 
-Como a aplicação não tem backend, a chave `VITE_*` é incorporada ao pacote JavaScript enviado ao navegador e **fica visível** para quem inspecionar o site. Para ambientes públicos, no console da chave:
+### 🔐 Segurança da chave
 
-- restrinja a chave por domínio de origem (HTTP referrer);
-- restrinja a chave à API habilitada (Generative Language API);
+Como não há backend, a chave `VITE_*` é incorporada ao JavaScript enviado ao navegador e **fica visível** para quem inspecionar o site. Em ambientes públicos, no console da chave:
+
+- restrinja por domínio de origem (HTTP referrer);
+- restrinja à API habilitada (Generative Language API);
 - defina uma cota máxima de uso.
 
-Para uso em produção com dados sensíveis, o ideal é mediar as chamadas por um backend. Isso está fora do escopo deste projeto.
+Para produção com dados sensíveis, o ideal é mediar as chamadas por um backend. Isso está fora do escopo deste projeto.
 
-## Tecnologias
+## 🧪 Testando o fluxo principal
 
-- React 19 e TypeScript
-- Vite
-- Tailwind CSS 4 (com `@tailwindcss/vite`)
-- react-router-dom 7
-- lucide-react (ícones)
-- react-loading-skeleton (estados de carregamento)
-- @fontsource/inter (fonte auto-hospedada)
-- API do Google Gemini (geração do diagnóstico e do chat)
-- ESLint e Prettier
-- Vitest, Testing Library e fast-check (testes)
+Confirme que o `.env` está configurado e que `npm run dev` está rodando.
 
-## Melhoria implementada
+| # | Ação | Resultado esperado |
+| :-: | --- | --- |
+| 1 | Abra a rota `/`. | O formulário aparece na etapa 1 (renda), com "Etapa 1 de 3" e 0%. |
+| 2 | Digite a renda (por exemplo `500000` vira `R$ 5.000,00`) e clique em **Avançar**. | Etapa 2, barra em 33%. Com o campo zerado, aparece erro e a etapa não avança. |
+| 3 | Informe gastos fixos e variáveis e clique em **Avançar**. | Etapa 3, barra em 67%. |
+| 4 | Escolha o tipo do objetivo, descreva-o, informe valor-alvo e prazo (1 a 600 meses) e clique em **Concluir**. | Navega para `/resultado/:id` e mostra skeletons com a mensagem de geração. |
+| 5 | Aguarde a resposta. | Resumo da simulação e quatro cartões: resumo, sugestões, renda extra e plano de ação. Em caso de erro, mensagem específica e **Tentar novamente**. |
+| 6 | No chat, pergunte algo (por exemplo "Como chego mais rápido ao meu objetivo?") e clique em **Enviar**. | A pergunta aparece, o botão fica desabilitado e a resposta é adicionada. Ao recarregar, a conversa continua. |
+| 7 | Clique em **Histórico**. | A simulação criada aparece na lista. |
+| 8 | Exclua a simulação. | O item some; com a lista vazia, aparece o estado vazio. A URL antiga mostra "simulação não encontrada". |
 
-- **Histórico de simulações:** a página `/historico` lista as simulações salvas no navegador, permite reabrir cada uma e excluir as que não interessam mais.
-- **Chat_Educador:** na página de resultado, a pessoa usuária conversa com o Educador Financeiro sobre a própria simulação. A conversa é enviada ao Gemini com o contexto da simulação e o histórico do chat fica salvo no navegador.
-- **Experiência de loading e erro:** enquanto o diagnóstico é gerado, a tela mostra skeletons com o formato dos cartões e uma mensagem de status acessível para leitores de tela. Cada tipo de falha (chave ausente, conexão, limite de uso, chave inválida, indisponibilidade, tempo esgotado e resposta inválida) tem mensagem própria e o botão "Tentar novamente". Chamadas duplicadas para a mesma simulação são evitadas e a requisição é cancelada ao sair da página.
+## 🗂️ Estrutura de pastas
 
-## Como testar o fluxo principal
+```text
+FinTech_IA/
+├── .kiro/          # especificações do projeto (requisitos, design e tarefas)
+├── docs/prints/    # capturas de tela usadas neste README
+└── src/
+    ├── components/
+    │   ├── features/   # formulário, diagnóstico e chat
+    │   ├── layout/     # layout raiz, cabeçalho, tema e tratamento de erros
+    │   └── shared/     # Button, Input, Divider, Header e PageHero
+    ├── context/        # contexto do tema
+    ├── data/           # tipos e limites da aplicação
+    ├── hooks/          # formulário, diagnóstico, chat e status de conexão
+    ├── pages/          # formulário, resultado, histórico e não encontrada
+    ├── services/       # Gemini, construção do prompt e localStorage
+    ├── styles/         # estilos globais e temas claro e escuro
+    ├── test/           # configuração dos testes
+    └── utils/          # máscara de moeda, validação, progresso, data e truncamento
+```
 
-Antes de começar, confirme que o `.env` está configurado e que `npm run dev` está em execução.
+## 🎓 Aprendizados
 
-1. Abra a aplicação na rota `/`. **Esperado:** o formulário aparece na etapa 1 (renda), com a barra de progresso em "Etapa 1 de 3" e 0%.
-2. Preencha a renda mensal (por exemplo, digite `500000` para ver `R$ 5.000,00`) e clique em "Avançar". **Esperado:** a etapa 2 é exibida e a barra mostra 33%. Se deixar o campo zerado, uma mensagem de erro aparece junto ao campo e a etapa não avança.
-3. Informe gastos fixos e variáveis e clique em "Avançar". **Esperado:** a etapa 3 é exibida e a barra mostra 67%.
-4. Escolha o tipo do objetivo, descreva-o, informe o valor-alvo e o prazo em meses (de 1 a 600) e clique em "Concluir". **Esperado:** a aplicação navega para `/resultado/:id` e exibe skeletons com a mensagem de que o diagnóstico está sendo gerado.
-5. Aguarde a resposta. **Esperado:** o resumo da simulação (renda, gastos, saldo mensal, objetivo, valor-alvo e prazo) e quatro cartões aparecem: resumo, sugestões práticas, ideias de renda extra e plano de ação. Se ocorrer erro, uma mensagem específica é exibida com o botão "Tentar novamente".
-6. No chat, escreva uma pergunta sobre a simulação (por exemplo, "Como chego mais rápido ao meu objetivo?") e clique em "Enviar". **Esperado:** a mensagem aparece na conversa, o botão fica desabilitado durante o envio e a resposta do Educador Financeiro é adicionada. Ao recarregar a página, a conversa continua visível.
-7. Clique em "Histórico". **Esperado:** a simulação criada aparece na lista.
-8. Exclua a simulação pelo histórico. **Esperado:** o item some da lista e, se a lista ficar vazia, uma mensagem de estado vazio é exibida. Acessar a URL antiga de `/resultado/:id` mostra que a simulação não foi encontrada.
-
-## Aprendizados
-
-- Em aplicações somente front-end, qualquer chave `VITE_*` vai para o pacote do navegador. Por isso, a restrição da chave no console do provedor é tão importante quanto manter o `.env` fora do repositório.
-- Isolar a montagem do prompt em uma função pura, sem React e sem rede, facilita testar a saída de forma determinística.
-- Validar a resposta da IA contra um formato esperado (JSON com campos e tamanhos definidos) evita exibir diagnósticos incompletos e permite tratar cada erro com uma mensagem própria.
-- Chamadas assíncronas em React exigem cuidado com o `StrictMode`, o cancelamento ao sair da página e a prevenção de requisições duplicadas.
+- Em aplicações somente front-end, qualquer chave `VITE_*` vai para o navegador. Restringir a chave no provedor importa tanto quanto manter o `.env` fora do repositório.
+- Isolar a montagem do prompt em uma função pura, sem React e sem rede, torna a saída testável e determinística.
+- Validar a resposta da IA contra um formato esperado evita exibir diagnósticos incompletos e permite uma mensagem para cada erro.
+- Chamadas assíncronas em React pedem cuidado com `StrictMode`, cancelamento ao sair da página e requisições duplicadas.
 - Tratar o `localStorage` como fonte não confiável (JSON inválido, cota excedida, indisponibilidade) evita que um dado corrompido derrube a aplicação.
-- Testes baseados em propriedades (como as de ida e volta da máscara de moeda e da persistência) encontram casos de borda que testes por exemplo não cobrem.
+- Testes por propriedades (ida e volta da máscara de moeda e da persistência) acham casos de borda que testes por exemplo não cobrem.
 
-## Prints
+---
 
-Adicione as capturas de tela em `docs/prints/` com os nomes abaixo. Enquanto os arquivos não existirem, as imagens não serão exibidas.
+<div align="center">
 
-![Tela inicial com o formulário de simulação na etapa de renda](docs/prints/tela-inicial.png)
+Feito com ☕ e TypeScript · O conteúdo gerado é educativo e não substitui orientação financeira profissional.
 
-![Página de resultado com o resumo da simulação e os quatro cartões do diagnóstico](docs/prints/resultado.png)
-
-![Página de histórico com a lista de simulações salvas](docs/prints/historico.png)
-
-![Chat com o Educador Financeiro sobre a simulação](docs/prints/chat.png)
-
-![Aplicação exibida no tema escuro](docs/prints/tema-escuro.png)
-
-## Estrutura de pastas
-
-Pastas de primeiro nível:
-
-- `.kiro/`: especificações e configurações do ambiente de desenvolvimento assistido.
-- `dist/`: saída gerada por `npm run build` (não versionada).
-- `docs/`: documentação do projeto; `docs/prints/` guarda as capturas de tela do README.
-- `node_modules/`: dependências instaladas pelo npm (não versionada).
-- `src/`: código-fonte da aplicação.
-
-Dentro de `src/`:
-
-- `components/features/`: componentes ligados a funcionalidades específicas (formulário, diagnóstico, histórico, chat).
-- `components/layout/`: layout raiz com cabeçalho, navegação e controle de tema.
-- `components/shared/`: componentes reutilizáveis, como Button, Input, Divider, Header e PageHero.
-- `context/`: contextos React, como o do tema.
-- `data/`: dados estáticos e constantes da aplicação.
-- `hooks/`: hooks personalizados.
-- `pages/`: páginas associadas às rotas (formulário, resultado, histórico e "não encontrada").
-- `services/`: integração com o Gemini (incluindo construção do prompt e leitura da resposta) e acesso ao `localStorage`.
-- `styles/`: estilos globais e variáveis CSS dos temas claro e escuro.
-- `test/`: configuração e utilitários compartilhados dos testes.
-- `utils/`: funções puras, como máscara de moeda, validação, progresso, truncamento de texto e formatação de data.
+</div>
