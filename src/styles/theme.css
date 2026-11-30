@@ -1,0 +1,42 @@
+/*
+ * Variáveis dos temas, selecionadas pelo atributo data-tema no elemento raiz.
+ * Contraste mínimo de 4.5:1 entre texto e fundo em ambos os temas (WCAG 2.1):
+ *   claro:  texto #111827/#fff = 17.7, mudo #4b5563/#fff = 7.6, primário #fff/#1d4ed8 = 6.7,
+ *           perigo #fff/#b91c1c = 6.5, sucesso/aviso derivados abaixo.
+ *   escuro: texto #f1f5f9/#0f172a = 16.3, mudo #cbd5e1/#0f172a = 12.0, primário #0f172a/#60a5fa = 7.0,
+ *           perigo #0f172a/#f87171 = 6.5.
+ */
+:root,
+:root[data-tema='claro'] {
+  color-scheme: light;
+  --cor-fundo: #ffffff;
+  --cor-superficie: #f3f4f6;
+  --cor-borda: #6b7280;
+  --cor-texto: #111827;
+  --cor-texto-suave: #4b5563;
+  --cor-primaria: #1d4ed8;
+  --cor-primaria-texto: #ffffff;
+  --cor-secundaria: #e5e7eb;
+  --cor-secundaria-texto: #111827;
+  --cor-perigo: #b91c1c;
+  --cor-perigo-texto: #ffffff;
+  --cor-erro-texto: #b91c1c;
+  --cor-foco: #1d4ed8;
+}
+
+:root[data-tema='escuro'] {
+  color-scheme: dark;
+  --cor-fundo: #0f172a;
+  --cor-superficie: #1e293b;
+  --cor-borda: #94a3b8;
+  --cor-texto: #f1f5f9;
+  --cor-texto-suave: #cbd5e1;
+  --cor-primaria: #60a5fa;
+  --cor-primaria-texto: #0f172a;
+  --cor-secundaria: #334155;
+  --cor-secundaria-texto: #f1f5f9;
+  --cor-perigo: #f87171;
+  --cor-perigo-texto: #0f172a;
+  --cor-erro-texto: #fca5a5;
+  --cor-foco: #93c5fd;
+}

@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import './theme.css';
+
+@theme inline {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --color-fundo: var(--cor-fundo);
+  --color-superficie: var(--cor-superficie);
+  --color-borda: var(--cor-borda);
+  --color-texto: var(--cor-texto);
+  --color-texto-suave: var(--cor-texto-suave);
+  --color-primaria: var(--cor-primaria);
+  --color-primaria-texto: var(--cor-primaria-texto);
+  --color-secundaria: var(--cor-secundaria);
+  --color-secundaria-texto: var(--cor-secundaria-texto);
+  --color-perigo: var(--cor-perigo);
+  --color-perigo-texto: var(--cor-perigo-texto);
+  --color-erro: var(--cor-erro-texto);
+}
+
+body {
+  margin: 0;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Indicador de foco visível de 2 px para navegação por teclado. */
+:focus-visible {
+  outline: 2px solid var(--cor-foco);
+  outline-offset: 2px;
+}

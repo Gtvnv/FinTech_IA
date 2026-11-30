@@ -1,0 +1,1115 @@
+{
+  "pbtResults": {
+    "2.2 Escrever teste de propriedade do round-trip da máscara": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987136287
+    },
+    "2.3 Escrever teste de propriedade de dígitos como centavos": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987137352
+    },
+    "2.9 Escrever teste de propriedade da validação de prazo": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987372148
+    },
+    "3.4 Escrever teste de propriedade de chave corrompida": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987463242
+    },
+    "3.2 Escrever teste de propriedade do round-trip da Simulacao": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987494137
+    },
+    "5.4 Escrever teste de propriedade do parsing válido": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987583356
+    },
+    "5.3 Escrever teste de propriedade da seleção de modelo": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987594272
+    },
+    "8.2 Escrever teste de propriedade de associação de rótulo e erro no Input": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987688075
+    },
+    "8.3 Escrever teste de propriedade de unicidade de ids": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987688432
+    },
+    "4.2 Escrever teste de propriedade de determinismo do prompt": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987750636
+    },
+    "5.7 Escrever teste de propriedade do round-trip do Diagnostico": {
+      "status": "passed",
+      "lastRunTimestamp": 1795987875626
+    },
+    "9.3 Escrever teste de propriedade de navegação entre etapas": {
+      "status": "passed",
+      "lastRunTimestamp": 1795988265056
+    },
+    "11.2 Escrever teste de propriedade de truncamento da descrição": {
+      "status": "passed",
+      "lastRunTimestamp": 1795988317662
+    },
+    "12.4 Escrever testes de propriedade e de exemplo do chat": {
+      "status": "passed",
+      "lastRunTimestamp": 1795988895039
+    }
+  },
+  "executionHistory": {
+    "1.1 Criar o projeto Vite + React 19 + TypeScript na raiz do workspace": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985682410
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985706442
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986404539
+      }
+    ],
+    "1.2 Criar a estrutura de pastas, tipos, limites e estilos base": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985683578
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986410586
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986652608
+      }
+    ],
+    "2.1 Implementar `src/utils/currencyMask.ts`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985684126
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986656035
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987009990
+      }
+    ],
+    "2.2 Escrever teste de propriedade do round-trip da máscara": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985684372
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987019675
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987148625
+      }
+    ],
+    "2.3 Escrever teste de propriedade de dígitos como centavos": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985684593
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987020155
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987150131
+      }
+    ],
+    "2.4 Escrever teste de propriedade de invariância a caracteres não numéricos": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985684892
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987154645
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987391399
+      }
+    ],
+    "2.5 Escrever teste de propriedade do limite superior da máscara": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985685878
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987155135
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987392273
+      }
+    ],
+    "2.6 Implementar `src/utils/validation.ts`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985686043
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986656863
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987010239
+      }
+    ],
+    "2.7 Escrever teste de propriedade da validação de renda": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985686172
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987155453
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987393077
+      }
+    ],
+    "2.8 Escrever teste de propriedade da validação de gasto e valor-alvo": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985686370
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987156107
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987393965
+      }
+    ],
+    "2.9 Escrever teste de propriedade da validação de prazo": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985686501
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987157425
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987394555
+      }
+    ],
+    "2.10 Escrever teste de propriedade da validação de descrição": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985686634
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987399205
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987523364
+      }
+    ],
+    "3.1 Implementar `src/services/storageService.ts`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985686892
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986657821
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987010861
+      }
+    ],
+    "3.2 Escrever teste de propriedade do round-trip da Simulacao": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985687056
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987399449
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987524274
+      }
+    ],
+    "3.3 Escrever teste de propriedade do rascunho": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985687291
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987399985
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987524983
+      }
+    ],
+    "3.4 Escrever teste de propriedade de chave corrompida": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985687783
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987400924
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987525435
+      }
+    ],
+    "3.5 Escrever teste de propriedade de falha de escrita": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985688231
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987401576
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987526171
+      }
+    ],
+    "3.6 Escrever teste de propriedade de ordenação e limite do histórico": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985688373
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987530630
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987637981
+      }
+    ],
+    "4.1 Implementar `src/services/promptBuilder.ts`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985689423
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987018712
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987146722
+      }
+    ],
+    "4.2 Escrever teste de propriedade de determinismo do prompt": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985689777
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987702622
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987829254
+      }
+    ],
+    "4.3 Escrever teste de propriedade da estrutura e cálculos do prompt": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985690122
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987703407
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987829473
+      }
+    ],
+    "4.4 Escrever teste de propriedade de entradas inválidas": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985690930
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987704076
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987830176
+      }
+    ],
+    "4.5 Escrever teste de propriedade da seleção de mensagens do chat": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985691182
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987837990
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987976691
+      }
+    ],
+    "5.1 Implementar o parser, o mapeamento de erros e a seleção de modelo": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985691493
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986658606
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987011925
+      }
+    ],
+    "5.2 Implementar `src/services/geminiService.ts`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985691708
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987018922
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987147225
+      }
+    ],
+    "5.3 Escrever teste de propriedade da seleção de modelo": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985691916
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987530763
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987638765
+      }
+    ],
+    "5.4 Escrever teste de propriedade do parsing válido": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985692181
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987531363
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987639819
+      }
+    ],
+    "5.5 Escrever teste de propriedade do corpo malformado": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985692308
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987532352
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987640387
+      }
+    ],
+    "5.6 Escrever teste de propriedade do mapeamento de status HTTP": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985692434
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987533208
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987641064
+      }
+    ],
+    "5.7 Escrever teste de propriedade do round-trip do Diagnostico": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985692540
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987838921
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987974841
+      }
+    ],
+    "5.8 Escrever teste de propriedade de não exposição da chave": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985692865
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987839502
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987975979
+      }
+    ],
+    "6. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985693001
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795990649540
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795990885159
+      }
+    ],
+    "7.1 Implementar `src/context/ThemeContext.tsx`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985693117
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987019223
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987148364
+      }
+    ],
+    "7.2 Implementar layout raiz, ErrorBoundary, roteador e ponto de entrada": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985693244
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987701972
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987828485
+      }
+    ],
+    "7.3 Escrever testes de exemplo de roteamento e tema": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985693382
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987984503
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988204816
+      }
+    ],
+    "8.1 Implementar os componentes em `src/components/shared`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985693526
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986659135
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987011388
+      }
+    ],
+    "8.2 Escrever teste de propriedade de associação de rótulo e erro no Input": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985693780
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987651142
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987695949
+      }
+    ],
+    "8.3 Escrever teste de propriedade de unicidade de ids": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985694428
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987651445
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987697240
+      }
+    ],
+    "9.1 Implementar `useFormularioSimulacao` e o cálculo de progresso": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985695176
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987702248
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987827998
+      }
+    ],
+    "9.2 Implementar a interface do formulário": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985695295
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987983112
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988202949
+      }
+    ],
+    "9.3 Escrever teste de propriedade de navegação entre etapas": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985695681
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988213140
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988273428
+      }
+    ],
+    "9.4 Escrever teste de propriedade do cálculo de progresso": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985695977
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987985366
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988205585
+      }
+    ],
+    "9.5 Escrever testes de exemplo do formulário": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985696095
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988276698
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988492677
+      }
+    ],
+    "10.1 Implementar os hooks `useDiagnostico` e `useOnlineStatus`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985696308
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987983362
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988203414
+      }
+    ],
+    "10.2 Implementar a `ResultadoPage` e seus componentes": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985696462
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988277684
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988491802
+      }
+    ],
+    "10.3 Escrever testes de exemplo da página de resultado": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985697226
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988612337
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988695116
+      }
+    ],
+    "11.1 Implementar a `HistoricoPage`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985697678
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987983736
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988203955
+      }
+    ],
+    "11.2 Escrever teste de propriedade de truncamento da descrição": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985697838
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988278671
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988491317
+      }
+    ],
+    "11.3 Escrever testes de exemplo do histórico": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985698093
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988279452
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988493363
+      }
+    ],
+    "12.1 Implementar `useChatEducador` e a validação da pergunta": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985698231
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988280034
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988494281
+      }
+    ],
+    "12.2 Implementar o componente `ChatEducador` e integrá-lo à `ResultadoPage`": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985698490
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988500220
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988607419
+      }
+    ],
+    "12.3 Escrever teste de propriedade de validação da pergunta": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985698663
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988500518
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988608252
+      }
+    ],
+    "12.4 Escrever testes de propriedade e de exemplo do chat": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985699514
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988700063
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988922838
+      }
+    ],
+    "13. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985699958
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795990888604
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795991000326
+      }
+    ],
+    "14.1 Criar o `README.md` em português do Brasil": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985700562
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988700618
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988923915
+      }
+    ],
+    "14.2 Ajustes finais de lint, formatação e build": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985700727
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988927366
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795990644576
+      }
+    ],
+    "15. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795985700999
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795991004253
+      },
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795991093787
+      }
+    ],
+    "1. Configurar o projeto e a base de código": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795986652797
+      }
+    ],
+    "2. Implementar máscara de moeda e validação": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987523516
+      }
+    ],
+    "3. Implementar a camada de armazenamento": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987638152
+      }
+    ],
+    "8. Implementar os componentes compartilhados": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987697473
+      }
+    ],
+    "5. Implementar a integração com o Gemini": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987976353
+      }
+    ],
+    "4. Implementar o construtor de prompt": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795987977947
+      }
+    ],
+    "7. Implementar tema, layout raiz e roteamento": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988205011
+      }
+    ],
+    "9. Implementar o formulário multi-step": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988494061
+      }
+    ],
+    "11. Implementar o histórico de simulações": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988494476
+      }
+    ],
+    "10. Implementar a página de resultado": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988695409
+      }
+    ],
+    "12. Implementar o chat com o Educador Financeiro": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795988923037
+      }
+    ],
+    "14. Documentação e verificação final": [
+      {
+        "executionId": "488c8cd3-c676-42a1-b3aa-c9550d5c0e85",
+        "chatSessionId": "sess_fb91b66e-8f6c-444d-9807-fa649d25b2f6",
+        "timestamp": 1795990645011
+      }
+    ]
+  }
+}
